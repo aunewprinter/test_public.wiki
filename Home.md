@@ -1,0 +1,3 @@
+Welcome to the test_public wiki!
+
+Первая страница WiKi
